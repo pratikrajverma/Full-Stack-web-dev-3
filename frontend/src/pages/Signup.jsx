@@ -1,7 +1,9 @@
 import React, { useState } from "react";
-import axiosInstance from "../axiosInstance";
+// import axiosInstance from "../axiosInstance";
 import axios from "axios";
 import { useNavigate, Link } from "react-router-dom";
+
+import { BackendUrl } from "../api";
 
 const Signup = () => {
 
@@ -28,7 +30,7 @@ const Signup = () => {
         try {
 
             const response = await axios.post(
-                "http://localhost:3000/signup",
+                 `${BackendUrl}/signup`,
                 formData
             );
 
