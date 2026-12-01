@@ -18,6 +18,12 @@ connectDB()
 
 const port = 3000 
 
+
+app.get('/', (req,res)=>{
+    res.send("<h1>welcome to backend</h1>")
+})
+
+
 app.listen(port, ()=>{
     console.log('server has started at port : ', port)
 }) 
